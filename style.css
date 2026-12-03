@@ -18,7 +18,9 @@ main {
 h1 {
   color: #1f4e8c;
 }
-
+h2 {
+  color:#111111
+}
 li {
   padding: 4px 0;
 }
